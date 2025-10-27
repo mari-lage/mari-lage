@@ -28,12 +28,12 @@ I work with autonomous platforms equipped with microstructure sensors, such as *
 
 ---
 
-## 📈 GitHub Stats
+<!-- ## 📈 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mari-lage&show_icons=true&count_private=true&hide=contribs)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mari-lage&layout=compact)
 
----
+----->
 
 ## 🌱 Outside the Office
 
