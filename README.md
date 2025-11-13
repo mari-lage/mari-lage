@@ -37,6 +37,6 @@ I work with autonomous platforms equipped with microstructure sensors, such as *
 
 ## 🌱 Outside the Office
 
-I love running and hiking in different places, but I also enjoy a good book over a nice cup of coffee. 
+I love running and hiking in different places, but I also enjoy a good book with a nice cup of coffee. 
 
 ---
